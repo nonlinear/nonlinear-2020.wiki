@@ -1,0 +1,2 @@
+- [nonlinear.nyc](http://nonlinear.nyc/)
+- email me at info@nicholasfrota.com or [twitter](http://twitter.com/nonlinear)
