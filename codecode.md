@@ -1,0 +1,12 @@
+
+- [Responsive Logos, Part 2: Making Logos Truly Responsive with Inline SVG | Viget](http://viget.com/inspire/responsive-logos-part-2-making-logos-truly-responsive-with-svg)
+- [Animating CSS Gradients, using only CSS — Medium](https://medium.com/@dave_lunny/animating-css-gradients-using-only-css-d2fd7671e759)
+- [Css trick to reproduce glimpse on native scroll](http://davidecalignano.it/css-trick-to-reproduce-glimpse-on-native-scroll/)
+- [Notepad++ code snippets manager - Stack Overflow](http://stackoverflow.com/questions/5147177/notepad-code-snippets-manager)
+- [Coloring SVGs in CSS Background Images by Noah Blon on CodePen](http://codepen.io/noahblon/blog/coloring-svgs-in-css-background-images)
+- [An Introduction To Graphical Effects in CSS](http://blogs.adobe.com/dreamweaver/2015/04/an-introduction-to-graphical-effects-in-css.html#)
+- [How to make a carousel using only HTML and CSS (no JavaScript required!)](http://dancort.es/web-design/2015/05/17/how-to-make-carousel-only-html-css-no-javascript.html#target-item-3)
+- [A Simple Mixin Alternative to Standard CSS Grids - Tuts+ Web Design Tutorial](http://webdesign.tutsplus.com/tutorials/a-simple-mixin-alternative-to-standard-css-grids--webdesign-16958)
+- [Using Pinterest Data Attributes and Meta Tags | CSS-Tricks](https://css-tricks.com/using-pinterest-data-attributes-and-meta-tags/?utm_source=dlvr.it&utm_medium=twitter)
+- [Native CSS Scroll Snap Points](http://blog.gospodarets.com/css-scroll-snap/)
+- [](http://www.sitepoint.com/accessible-footnotes-css/)
